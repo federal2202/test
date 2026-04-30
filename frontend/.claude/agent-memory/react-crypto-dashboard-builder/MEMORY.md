@@ -1,0 +1,3 @@
+- [Crypto API response shape](project_api_shape.md) — /projects returns {name, market_cap, total_volume, fdv}; all numeric fields nullable
+- [No external UI libraries](feedback_no_ui_libs.md) — hard constraint; native HTML + Tailwind only, no shadcn/MUI/Chakra
+- [Frontend stack and architecture](project_stack.md) — React 18 + Vite + Tailwind, JS only, modular hook/utils/components split
