@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Claude agent config / memory
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build output
+dist/
+build/
+
+# Env / editor
+.env
+.env.local
+.DS_Store
+.vscode/
+.idea/
